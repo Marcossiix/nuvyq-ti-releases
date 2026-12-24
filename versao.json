@@ -1,21 +1,18 @@
 {
- "versao": "1.5.0",
+ "versao": "1.5.1",
  "data": "24/12/2026",
  "notas": [
-  "Instalador com atualização pelo próprio app.",
-  "Ficha completa do computador: placa-mãe, chipset, memória e tipo de DDR.",
-  "Avisos do Windows com a causa e como resolver.",
-  "Otimização de memória e processador.",
-  "Limpeza de TEMP, %TEMP% e Prefetch."
+  "Corrigido o alarme falso de identificadores no svchost.",
+  "O app diz quem mais segura identificadores, contando cada processo separado."
  ],
  "instalador": {
-  "arquivo": "arquivos/NUVYQ-TI-Setup-1.5.0.exe",
-  "sha256": "e870cf9b05bbe52fd62ea24161e439da877843d70854dfa1633d1fb1a7ca8318",
-  "tam": 2566583
+  "arquivo": "arquivos/NUVYQ-TI-Setup-1.5.1.exe",
+  "sha256": "05c5a33da82b04b4a84df40c4e08884e350af7df77bb50e0e7859947c87916a0",
+  "tam": 2568166
  },
  "portatil": {
-  "arquivo": "arquivos/NUVYQ-TI-portatil-1.5.0.exe",
-  "sha256": "fea0a0558c63a575dc512415741f84df3e01c8dd0726c48c72229cf7b2e086fa",
-  "tam": 1717760
+  "arquivo": "arquivos/NUVYQ-TI-portatil-1.5.1.exe",
+  "sha256": "4442d83cff202a70864733915a572a95ef363fc038dfaefd0e7360a3f7a3af45",
+  "tam": 1721344
  }
 }

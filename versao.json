@@ -1,19 +1,32 @@
 {
- "versao": "1.8.0",
+ "versao": "1.8.1",
  "data": "24/12/2026",
  "notas": [
-  "Drivers: clique em Atualizar e o app baixa e instala na própria tela, só o compatível com a peça.",
-  "Tela Input lag: acha e corrige o que tira desempenho.",
-  "Baixar processos em segundo plano num clique."
+  "Falha corrigida sai sozinha da lista de Avisos e vai para Resolvidos.",
+  "Quando o antivírus acusa o próprio NUVYQ TI, o app compara o arquivo com o oficial."
  ],
  "instalador": {
-  "arquivo": "arquivos/NUVYQ-TI-Setup-1.8.0.exe",
-  "sha256": "8daadb7e78ced5b8ec0fa909410a91f04c3c42556ee6f7ef0bc51fcd4764ee6f",
-  "tam": 2608892
+  "arquivo": "arquivos/NUVYQ-TI-Setup-1.8.1.exe",
+  "sha256": "9beaec735398aae3be3f4e5cf0372a2550dfe862b5a4a721071df6991a3a4f38",
+  "tam": 2610393
  },
  "portatil": {
-  "arquivo": "arquivos/NUVYQ-TI-portatil-1.8.0.exe",
-  "sha256": "cf6c992f4c30a11334201fd1d50fc3401fafdc35191d02de09fbe0c4828a584f",
-  "tam": 1858048
- }
+  "arquivo": "arquivos/NUVYQ-TI-portatil-1.8.1.exe",
+  "sha256": "8e3dcfdc1a7afdb6c8aa0cd50db047845cbb3b026783dbe6afcf891c013068ee",
+  "tam": 1865728
+ },
+ "oficiais": [
+  "e870cf9b05bbe52fd62ea24161e439da877843d70854dfa1633d1fb1a7ca8318",
+  "05c5a33da82b04b4a84df40c4e08884e350af7df77bb50e0e7859947c87916a0",
+  "a650c7c65767d305f9f856ea6f831b2293f1a63c1272a498277909127f36b383",
+  "4470308e38b36dc5cfb1dcddfd780a9cc0563fd2d8610d673e643442bec00b25",
+  "8daadb7e78ced5b8ec0fa909410a91f04c3c42556ee6f7ef0bc51fcd4764ee6f",
+  "9beaec735398aae3be3f4e5cf0372a2550dfe862b5a4a721071df6991a3a4f38",
+  "fea0a0558c63a575dc512415741f84df3e01c8dd0726c48c72229cf7b2e086fa",
+  "4442d83cff202a70864733915a572a95ef363fc038dfaefd0e7360a3f7a3af45",
+  "e9668c3c71fd959fcb062177c5640b03c81d8be8cdd68e8a06a121457765b4cd",
+  "47fd771c80ccc69634000f06a18e06badbfc8ab31031dc69cbd75bfebb458b4f",
+  "cf6c992f4c30a11334201fd1d50fc3401fafdc35191d02de09fbe0c4828a584f",
+  "8e3dcfdc1a7afdb6c8aa0cd50db047845cbb3b026783dbe6afcf891c013068ee"
+ ]
 }

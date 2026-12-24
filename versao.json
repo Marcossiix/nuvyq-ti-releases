@@ -1,19 +1,22 @@
 {
- "versao": "1.8.2",
+ "versao": "1.9.0",
  "data": "24/12/2026",
  "notas": [
-  "O botão Atualizar aparece sozinho em até 10 minutos, com o app aberto.",
-  "Um clique já atualiza e reabre o app."
+  "Acesso remoto: mande um link e acesse o PC do cliente, com todas as informações do sistema dele.",
+  "Desinstalar: remove programas, inclusive os que não saem do jeito normal.",
+  "Teste de estresse: força cada peça e aponta qual falhou e de onde veio o erro.",
+  "Avisos de hardware agora dizem a peça de origem.",
+  "Reparo mostra o código e a causa quando o DISM falha."
  ],
  "instalador": {
-  "arquivo": "arquivos/NUVYQ-TI-Setup-1.8.2.exe",
-  "sha256": "4ab2b6b86c19574f3bdfaf3d50c5821ac01c5ac956875cc24abb70667d32a568",
-  "tam": 2610744
+  "arquivo": "arquivos/NUVYQ-TI-Setup-1.9.0.exe",
+  "sha256": "e1003e5669b70f15b9b9cd75641cb7b718e6de4017cd5cfe6eeafd4cebcb7116",
+  "tam": 2649967
  },
  "portatil": {
-  "arquivo": "arquivos/NUVYQ-TI-portatil-1.8.2.exe",
-  "sha256": "44118c59259197ca6908ef6516009cedba2d19538c60847b04fe943111f3caec",
-  "tam": 1866752
+  "arquivo": "arquivos/NUVYQ-TI-portatil-1.9.0.exe",
+  "sha256": "e1c2c5e8068cd42a7a237eb5f96c3d60cc213eff459c14099ce59247f05c19de",
+  "tam": 2004480
  },
  "oficiais": [
   "e870cf9b05bbe52fd62ea24161e439da877843d70854dfa1633d1fb1a7ca8318",
@@ -23,12 +26,14 @@
   "8daadb7e78ced5b8ec0fa909410a91f04c3c42556ee6f7ef0bc51fcd4764ee6f",
   "9beaec735398aae3be3f4e5cf0372a2550dfe862b5a4a721071df6991a3a4f38",
   "4ab2b6b86c19574f3bdfaf3d50c5821ac01c5ac956875cc24abb70667d32a568",
+  "e1003e5669b70f15b9b9cd75641cb7b718e6de4017cd5cfe6eeafd4cebcb7116",
   "fea0a0558c63a575dc512415741f84df3e01c8dd0726c48c72229cf7b2e086fa",
   "4442d83cff202a70864733915a572a95ef363fc038dfaefd0e7360a3f7a3af45",
   "e9668c3c71fd959fcb062177c5640b03c81d8be8cdd68e8a06a121457765b4cd",
   "47fd771c80ccc69634000f06a18e06badbfc8ab31031dc69cbd75bfebb458b4f",
   "cf6c992f4c30a11334201fd1d50fc3401fafdc35191d02de09fbe0c4828a584f",
   "8e3dcfdc1a7afdb6c8aa0cd50db047845cbb3b026783dbe6afcf891c013068ee",
-  "44118c59259197ca6908ef6516009cedba2d19538c60847b04fe943111f3caec"
+  "44118c59259197ca6908ef6516009cedba2d19538c60847b04fe943111f3caec",
+  "e1c2c5e8068cd42a7a237eb5f96c3d60cc213eff459c14099ce59247f05c19de"
  ]
 }

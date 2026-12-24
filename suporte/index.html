@@ -1,0 +1,25 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Suporte NUVYQ</title>
+<meta property="og:title" content="Suporte NUVYQ"><meta property="og:description" content="Abra no computador que precisa de ajuda.">
+<style>
+@font-face{font-family:Poppins;src:url(p400.woff2);font-weight:400}@font-face{font-family:Poppins;src:url(p600.woff2);font-weight:600}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#061315 radial-gradient(90% 60% at 50% 0,#0f4a47 0,transparent 70%) no-repeat;color:#eef8f6;font:400 17px/1.6 Poppins,system-ui,sans-serif;display:flex;justify-content:center;padding:clamp(28px,7vh,80px) 22px}
+main{width:100%;max-width:600px}.m{font-weight:600;color:#1fe6ca;margin:0 0 34px}h1{font-size:clamp(27px,6vw,38px);line-height:1.2;font-weight:600;margin:0 0 14px;text-wrap:balance}p{margin:0 0 18px;color:#b4cbc8}
+.b{display:block;width:100%;text-align:center;border:0;cursor:pointer;text-decoration:none;background:#1fe6ca;color:#04231f;font:600 18px Poppins,system-ui,sans-serif;padding:17px 24px;border-radius:14px;margin:26px 0 30px}.b:hover{background:#6ff5e2}.b:focus-visible{outline:3px solid #fff;outline-offset:3px}
+ol{margin:0 0 26px;padding:0;list-style:none;counter-reset:n}li{counter-increment:n;padding:14px 0 14px 46px;position:relative;border-top:1px solid #1c3c3d}li:before{content:counter(n);position:absolute;left:4px;color:#1fe6ca;font-weight:600}
+.al{border-left:3px solid #ffb454;padding:2px 0 2px 16px;color:#f3e3cb}[hidden]{display:none!important}small{color:#8fb0ac;overflow-wrap:anywhere;display:block}
+</style><main><p class="m">NUVYQ Suporte</p>
+<section id="pc" hidden><h1>Seu técnico vai te ajudar por aqui</h1><p>Baixe o programa e abra. Ele mostra o nome de quem está pedindo acesso, e nada acontece antes de você permitir.</p>
+<a class="b" id="bx">Baixar programa de suporte</a>
+<ol><li>Abra o arquivo que foi baixado. O Windows pede permissão para ele rodar.</li><li>Confira o nome do técnico e clique em Permitir acesso.</li><li>Quando ele for entrar, clique em Aceitar.</li></ol>
+<p>O Windows pode avisar que não reconhece o programa, porque ele é novo. Se isso acontecer, ligue para o técnico antes de continuar.</p>
+<p class="al">Só continue se você pediu ajuda. Se alguém ligou dizendo ser do banco, da Microsoft ou da operadora e mandou este link, feche esta página: é golpe.</p>
+<small id="v"></small></section>
+<section id="cel" hidden><h1>Abra este link no computador</h1><p>O suporte funciona no computador com Windows que precisa de ajuda. Mande o link para você mesmo e abra lá.</p><button class="b" id="cp">Copiar link</button></section>
+<section id="ruim" hidden><h1>Este link não está completo</h1><p>Copie o link inteiro da mensagem do técnico, ou peça um novo a ele.</p></section>
+<section id="erro" hidden><h1>Não consegui preparar o download</h1><p>Confira a internet e atualize a página. Se continuar, avise o técnico.</p></section></main>
+<script>
+const $=i=>document.getElementById(i),m=n=>['pc','cel','ruim','erro'].forEach(x=>$(x).hidden=x!==n);
+async function abrir(){const c=location.hash.slice(1).toUpperCase();if(!/^[A-HJKMNP-Z2-9]{20}$/.test(c))return m('ruim');if(!/Windows NT/.test(navigator.userAgent))return m('cel');
+try{const v=await(await fetch('../versao.json',{cache:'no-store'})).json();if(!/^arquivos\/[\w.-]+\.exe$/.test(v.portatil.arquivo))throw 0;$('bx').href='../'+v.portatil.arquivo;$('bx').download='NUVYQ-Suporte-'+c+'.exe';$('v').textContent='Versão '+v.versao+', '+(v.portatil.tam/1048576).toFixed(1).replace('.',',')+' MB, para Windows 10 e 11.';m('pc')}catch(e){m('erro')}}
+addEventListener('hashchange',abrir);abrir();$('cp').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('cp').textContent='Link copiado'}catch(e){prompt('Copie o link:',location.href)}};
+</script></html>

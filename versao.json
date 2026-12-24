@@ -1,18 +1,19 @@
 {
- "versao": "1.5.1",
+ "versao": "1.6.0",
  "data": "24/12/2026",
  "notas": [
-  "Corrigido o alarme falso de identificadores no svchost.",
-  "O app diz quem mais segura identificadores, contando cada processo separado."
+  "Botão Corrigir sozinho em cada falha e Corrigir tudo: baixa e instala da Microsoft o que faltar.",
+  "O app descobre se o PC apagou por corte de energia, botão segurado ou suspensão.",
+  "Corrigido o alarme falso de identificadores no svchost."
  ],
  "instalador": {
-  "arquivo": "arquivos/NUVYQ-TI-Setup-1.5.1.exe",
-  "sha256": "05c5a33da82b04b4a84df40c4e08884e350af7df77bb50e0e7859947c87916a0",
-  "tam": 2568166
+  "arquivo": "arquivos/NUVYQ-TI-Setup-1.6.0.exe",
+  "sha256": "a650c7c65767d305f9f856ea6f831b2293f1a63c1272a498277909127f36b383",
+  "tam": 2574945
  },
  "portatil": {
-  "arquivo": "arquivos/NUVYQ-TI-portatil-1.5.1.exe",
-  "sha256": "4442d83cff202a70864733915a572a95ef363fc038dfaefd0e7360a3f7a3af45",
-  "tam": 1721344
+  "arquivo": "arquivos/NUVYQ-TI-portatil-1.6.0.exe",
+  "sha256": "e9668c3c71fd959fcb062177c5640b03c81d8be8cdd68e8a06a121457765b4cd",
+  "tam": 1748480
  }
 }

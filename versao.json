@@ -1,19 +1,19 @@
 {
- "versao": "1.6.0",
+ "versao": "1.7.0",
  "data": "24/12/2026",
  "notas": [
-  "Botão Corrigir sozinho em cada falha e Corrigir tudo: baixa e instala da Microsoft o que faltar.",
-  "O app descobre se o PC apagou por corte de energia, botão segurado ou suspensão.",
-  "Corrigido o alarme falso de identificadores no svchost."
+  "Teste completo da internet da casa: velocidade, cabo, Wi-Fi, DNS e onde está o problema.",
+  "Botão Melhorar agora e lista de aparelhos na rede.",
+  "Vírus detectado agora mostra qual é o arquivo."
  ],
  "instalador": {
-  "arquivo": "arquivos/NUVYQ-TI-Setup-1.6.0.exe",
-  "sha256": "a650c7c65767d305f9f856ea6f831b2293f1a63c1272a498277909127f36b383",
-  "tam": 2574945
+  "arquivo": "arquivos/NUVYQ-TI-Setup-1.7.0.exe",
+  "sha256": "4470308e38b36dc5cfb1dcddfd780a9cc0563fd2d8610d673e643442bec00b25",
+  "tam": 2591195
  },
  "portatil": {
-  "arquivo": "arquivos/NUVYQ-TI-portatil-1.6.0.exe",
-  "sha256": "e9668c3c71fd959fcb062177c5640b03c81d8be8cdd68e8a06a121457765b4cd",
-  "tam": 1748480
+  "arquivo": "arquivos/NUVYQ-TI-portatil-1.7.0.exe",
+  "sha256": "47fd771c80ccc69634000f06a18e06badbfc8ab31031dc69cbd75bfebb458b4f",
+  "tam": 1799680
  }
 }

@@ -1,19 +1,19 @@
 {
- "versao": "1.7.0",
+ "versao": "1.8.0",
  "data": "24/12/2026",
  "notas": [
-  "Teste completo da internet da casa: velocidade, cabo, Wi-Fi, DNS e onde está o problema.",
-  "Botão Melhorar agora e lista de aparelhos na rede.",
-  "Vírus detectado agora mostra qual é o arquivo."
+  "Drivers: clique em Atualizar e o app baixa e instala na própria tela, só o compatível com a peça.",
+  "Tela Input lag: acha e corrige o que tira desempenho.",
+  "Baixar processos em segundo plano num clique."
  ],
  "instalador": {
-  "arquivo": "arquivos/NUVYQ-TI-Setup-1.7.0.exe",
-  "sha256": "4470308e38b36dc5cfb1dcddfd780a9cc0563fd2d8610d673e643442bec00b25",
-  "tam": 2591195
+  "arquivo": "arquivos/NUVYQ-TI-Setup-1.8.0.exe",
+  "sha256": "8daadb7e78ced5b8ec0fa909410a91f04c3c42556ee6f7ef0bc51fcd4764ee6f",
+  "tam": 2608892
  },
  "portatil": {
-  "arquivo": "arquivos/NUVYQ-TI-portatil-1.7.0.exe",
-  "sha256": "47fd771c80ccc69634000f06a18e06badbfc8ab31031dc69cbd75bfebb458b4f",
-  "tam": 1799680
+  "arquivo": "arquivos/NUVYQ-TI-portatil-1.8.0.exe",
+  "sha256": "cf6c992f4c30a11334201fd1d50fc3401fafdc35191d02de09fbe0c4828a584f",
+  "tam": 1858048
  }
 }
